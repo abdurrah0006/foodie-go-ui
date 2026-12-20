@@ -1,152 +1,55 @@
-# 🍔 FoodieGo – Mobile Food Delivery UI/UX Case Study
+# FoodieGo UI
 
-## 📖 Overview
+FoodieGo is a mobile ordering design covering meal selection, customisation, checkout and delivery.
 
-FoodieGo is a complete mobile-first food delivery application designed as part of a UI/UX internship project. The objective was to create an intuitive, visually engaging, and scalable food ordering experience while following modern UX principles and industry-standard design practices.
+Created as a Syntecxhub UI/UX design project.
 
-The project was designed entirely in Figma using reusable components, consistent spacing systems, responsive layouts, and a scalable design system.
+[Live showcase](https://abdurrah0006.github.io/foodie-go-ui/) · [Case study](https://abdurrah0006.github.io/#/projects/foodie-go-ui)
 
----
+![FoodieGo UI preview](screenshots/cover.webp)
 
-# 👥 Target Audience
+## What it does
 
-The application is designed for:
+Product screens put options near the item. The cart and payment views repeat the order details before confirmation.
 
-- Busy professionals looking for fast ordering
-- Students searching for affordable meals
-- Families placing group orders
-- Everyday users who frequently order food online
+- Menu browsing
+- Meal customisation
+- Cart
+- Payment screens
+- Order confirmation
 
----
+## Technology
 
-# ✨ Key Features
+`Figma` · `Auto Layout` · `Components`
 
-### 🔍 Discovery
+I used Figma components for product cards, controls and confirmation sheets, then grouped the exported screens into a browsable flow.
 
-- Home Screen
-- Restaurant Discovery
-- Category Navigation
-- Promotional Banners
+## Run locally
 
-### 🍔 Food Experience
+From the repository root, serve the site with Python 3.
 
-- Restaurant Menu
-- Product Detail Pages
-- Multiple Product Variations
+```sh
+python -m http.server 5500 --directory "showcase"
+```
 
-### 🛒 Ordering
+Open [localhost:5500](http://localhost:5500/) in a browser.
 
-- Smart Cart System
-- Coupon Integration
-- Upsell Recommendations
-- Payment Selection
-- Payment Success
-- Order Confirmation
-- Order Tracking
+Open the original Figma file in Figma to inspect the design. The [presentation PDF](FoodieGo.pdf) and exported screens are available in the repository. The web gallery displays the design and does not process real transactions.
 
-### 👤 User Account
+## Implementation notes
 
-- User Profile
-- Address Management
-- Order History
-- Loyalty Points
-- Password Management
-- App Settings
-- Notification Preferences
+Variations and add-ons can crowd the main action. Repeating the same arrangement on each food screen makes comparison easier.
 
----
+I learned to check the order as a sequence, from the first item tap through the confirmation state.
 
-# 🎨 Design Principles Used
+## More screenshots
 
-This project follows modern UX methodologies including:
+![FoodieGo UI view 2](screenshots/view-1.webp)
 
-- Mobile-First Design
-- Visual Hierarchy
-- Progressive Disclosure
-- Accessibility Best Practices
-- Component-Based Design
-- Design Consistency
-- Human-Centered Design
-- Clear Information Architecture
-- Touch-Friendly Interactions
-- Responsive Layout Thinking
+![FoodieGo UI view 3](screenshots/view-2.webp)
 
----
+![FoodieGo UI view 4](screenshots/view-3.webp)
 
-# 📱 Screens Designed
+## Deployment
 
-* Splash Screen
-* Home
-* Restaurant Menu
-* Product Detail 1
-* Product Detail 2
-* Product Detail 3
-* Product Detail 4
-* Product Detail 4
-* Cart
-* Payment
-* Payment Success Popup
-* Order Confirmation Popup
-* User Profile
-* Settings
-
----
-
-# 🧠 UX Considerations
-
-Throughout the design process, emphasis was placed on:
-
-* Reducing cognitive load
-* Faster decision-making
-* High visual clarity
-* Accessible touch targets
-* Clear pricing hierarchy
-* Emotional feedback
-* Frictionless checkout
-* Personalized user experience
-
----
-
-# 🛠️ Tools Used
-
-* Figma
-* Auto Layout
-* Components
-* Variants
-* Prototyping
-
----
-
-# 📈 Skills Demonstrated
-
-This project showcases practical experience in:
-
-* User Interface Design
-* User Experience Design
-* Mobile App Design
-* Product Thinking
-* Information Architecture
-* Design Systems
-* Interaction Design
-* Visual Design
-* Responsive Design
-* Component-Based Workflow
-* UX Problem Solving
-
----
-
-# 📄 License
-
-This project was created for educational, internship, and portfolio purposes.
-
----
-
-# 👨‍💻 Author
-
-Abdur Rahman
-
-UI/UX Designer
-
-**GitHub:** `abdurrah2511`
-
-**LinkedIn:** `abdurrah2511`
+The Pages workflow publishes from `main`. [View the workflow](.github/workflows/pages.yml).
